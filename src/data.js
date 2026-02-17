@@ -32,14 +32,15 @@ export const listTools = [
   { id: 2, nama: "CSS", ket: "Styling Language", gambar: "/assets/tools/css.png" },
   { id: 3, nama: "JavaScript", ket: "Programming Language", gambar: "/assets/tools/js.png" },
   { id: 4, nama: "PHP", ket: "Backend Development", gambar: "/assets/tools/php.png" },
-  { id: 5, nama: "SQL", ket: "Database Management", gambar: "/assets/tools/mysql.png" },
+  { id: 5, nama: "MySQL", ket: "Database Management", gambar: "/assets/tools/mysql.png" },
   { id: 6, nama: "Blender", ket: "3D Modeling & Animation", gambar: "/assets/tools/blender.png" },
   { id: 7, nama: "Adobe After Effects", ket: "Visual Effects & Motion Graphics", gambar: "/assets/tools/after.png" },
   { id: 8, nama: "Adobe Photoshop", ket: "Image Editing", gambar: "/assets/tools/ps.png" },
   { id: 9, nama: "Adobe Illustrator", ket: "Vector Design", gambar: "/assets/tools/ai.png" },
   { id: 10, nama: "CorelDRAW", ket: "Graphic Design", gambar: "/assets/tools/corel.png" },
   { id: 11, nama: "Python", ket: "Programming Language", gambar: "/assets/tools/py.png" },
-  { id: 12, nama: "Adobe Premiere Pro", ket: "Video Editing", gambar: "/assets/tools/primer.png" }
+  { id: 12, nama: "Adobe Premiere Pro", ket: "Video Editing", gambar: "/assets/tools/primer.png" },
+  { id: 13, nama: "Figma", ket: "UI/UX Design", gambar: "/assets/tools/figma.png" }
 ];
 
 
@@ -61,7 +62,7 @@ export const listProyek = [
     fullDescription:
       "A cinematic 3D short scene created in Blender exploring solitude inside a quiet classroom environment with realistic lighting and cloth simulation.",
     image: Proyek1,
-    url: "https://www.instagram.com/reel/DUsoerHkv91",
+    url: "https://www.instagram.com/reel/DUsoerHkv91/",
     type: "instagram",
     borderColor: "#3B82F6",
     gradient: "linear-gradient(145deg, #3B82F6, #000)",
@@ -70,13 +71,13 @@ export const listProyek = [
   // 🎨 DESIGN (1)
   {
     id: 2,
-    title: "Brand Identity Design",
-    category: "Design",
-    subtitle: "Modern Logo & Visual Identity",
+    title: "Lamborghini Diablo at Sunset",
+    category: "Animation",
+    subtitle: "Cinematic 3D Short Scene",
     fullDescription:
-      "A complete brand identity design including logo creation, typography system, and modern visual assets designed using Adobe Illustrator and Photoshop.",
+      "Speed ​​Thrills is a 3D cinematic animation featuring a Lamborghini Diablo speeding down a highway at sunset. The project focuses on realism, motion blur, dynamic lighting, and exhaust flame effects to create an immersive sense of speed.",
     image: Proyek2,
-    url: "https://www.instagram.com/",
+    url: "https://www.instagram.com/reel/DRPJkG9krdz/",
     type: "instagram",
     borderColor: "#EC4899",
     gradient: "linear-gradient(145deg, #EC4899, #000)",
@@ -85,27 +86,28 @@ export const listProyek = [
   // 💻 WEB (3)
   {
     id: 3,
-    title: "Company Profile Website",
-    category: "Web Development",
-    subtitle: "Responsive Business Website",
+    title: "Midnight Performance — Cinematic Car Render",
+    category: "Animation",
+    subtitle: "Cinematic 3D Short Scene",
     fullDescription:
-      "A responsive company profile website built using HTML, CSS, JavaScript, and PHP with database integration.",
+      "A high-detail 3D automotive render created in Blender, showcasing a white supercar in a cinematic night environment.",
     image: Proyek3,
-    url: "https://github.com/username/company-profile",
-    type: "github",
-    borderColor: "#10B981",
-    gradient: "linear-gradient(145deg, #10B981, #000)",
+    url: "https://www.instagram.com/reel/DRPJkG9krdz/",
+    type: "instagram",
+    borderColor: "#535692",
+    gradient: "linear-gradient(145deg, #4869ec, #000000)",
   },
+
 
   {
     id: 4,
-    title: "Portfolio Website",
-    category: "Web Development",
-    subtitle: "Modern Interactive Portfolio",
+    title: "Sistem Pemesanan Ayam Geprek",
+    category: "Fullstack Web Development",
+    subtitle: "Fullstack Web Application",
     fullDescription:
       "A modern interactive portfolio built using React and Tailwind CSS featuring smooth animations and responsive layout.",
     image: Proyek4,
-    url: "https://github.com/username/portfolio",
+    url: "https://github.com/Yudistiradev/sistem-geprek",
     type: "github",
     borderColor: "#6366F1",
     gradient: "linear-gradient(145deg, #6366F1, #000)",
@@ -113,13 +115,13 @@ export const listProyek = [
 
   {
     id: 5,
-    title: "Hotel Reservation System",
+    title: "Faculty Library",
     category: "Web Development",
     subtitle: "Fullstack Web Application",
     fullDescription:
-      "A hotel reservation web application built with PHP and MySQL including admin dashboard and booking management system.",
+      "Web-based Library Information System built using PHP, MySQL, HTML, CSS, and JavaScript, Features include Admin Dashboard, Book Management, User Authentication, and Borrowing System.",
     image: Proyek5,
-    url: "https://github.com/username/hotel-system",
+    url: "https://github.com/Yudistiradev/perpus-fakultas",
     type: "github",
     borderColor: "#F59E0B",
     gradient: "linear-gradient(145deg, #F59E0B, #000)",
@@ -127,13 +129,13 @@ export const listProyek = [
 
   {
     id: 6,
-    title: "Hotel Reservation System",
+    title: "Live UCL Schedule",
     category: "Web Development",
     subtitle: "Fullstack Web Application",
     fullDescription:
-      "A hotel reservation web application built with PHP and MySQL including admin dashboard and booking management system.",
-    image: Proyek5,
-    url: "https://github.com/username/hotel-system",
+      "Live UCL Schedule adalah web application yang menampilkan jadwal pertandingan UEFA Champions League secara real-time menggunakan integrasi API Key dari penyedia data sepak bola.",
+    image: Proyek6,
+    url: "https://github.com/Yudistiradev/jadwal-ucl",
     type: "github",
     borderColor: "#78f50b",
     gradient: "linear-gradient(145deg, #6df50b, #000)",
